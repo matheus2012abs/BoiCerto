@@ -1,0 +1,15 @@
+boicerto/
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+└── src/
+    ├── app/
+    │   ├── dashboard/page.tsx
+    │   ├── globals.css
+    │   ├── layout.tsx
+    │   └── page.tsx
+    ├── components/
+    │   ├── app-sidebar.tsx
+    │   └── metric-card.tsx
+    └── lib/
+        └── navigation.ts
