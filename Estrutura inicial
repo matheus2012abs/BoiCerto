@@ -1,0 +1,4 @@
+npx create-next-app@latest boicerto --typescript --tailwind --eslint --app --src-dir
+cd boicerto
+npm install lucide-react recharts
+npm run dev
